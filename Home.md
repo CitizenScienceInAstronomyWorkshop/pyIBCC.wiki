@@ -2,11 +2,11 @@
 
 IBCC is a probabilistic method for reducing a set of classifications from citizen scientists to a combined classification. As part of the process of reduction, IBCC weights users with a confusion matrix. This page will describe how to run the IBCC code and what data format it requires, and how to interpret its results so you can compare IBCC with other reduction/combination/user weighting methods.
 
-For anything that's unclear here, please ask edwin@robots.ox.ac.uk .
+For anything that's unclear here, please ask edwin.simpson@gmail.com.
 
 ### Warning
 
-This needs is new code that needs more thorough testing for accuracy and speed. It has been verified against a well-tested Matlab implementation of IBCC. 
+While ibcc.py is fairly well tested, the other variants are new code that needs more thorough testing for accuracy and speed.
 
 ## Getting the software
 
