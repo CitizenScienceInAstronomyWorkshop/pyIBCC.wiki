@@ -22,7 +22,7 @@ IBCC requires as input the following CSV files.
 
 This is the input classifications table containing the responses from citizen scientists. Can be in one of two formats. 
 
-a) Sparse list format (suitable when many classifiers provide only a few responses), with the following columns: userID, subjectID, score. All three columns should contain **integer** values. 
+a) Sparse list format (suitable when many classifiers provide only a few responses), which is a 2-D array of size Nx3 where N is the number of classifications. The sparse list has the following columns: userID, subjectID, score. All three columns should contain **integer** values. 
 
 1. The userID should be a unique identifier for the citizen scientist. Users who were not logged in could all be assigned the same ID if you want to merge them, or assigned some other arbitrary ID value if you wish to distinguish them by session. 
 
